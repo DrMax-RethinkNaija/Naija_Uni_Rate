@@ -6,7 +6,27 @@
     "acronym": "UNILAG",
     "type": "federal",
     "state": "Lagos",
-    "departments": ["Accounting", "Biochemistry", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Electrical Engineering", "English", "Law", "Mass Communication", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Pharmacy", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "ui",
@@ -15,7 +35,30 @@
     "acronym": "UI",
     "type": "federal",
     "state": "Oyo",
-    "departments": ["Agricultural Science", "Biochemistry", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Linguistics", "Mathematics", "Medicine & Surgery", "Microbiology", "Pharmacy", "Philosophy", "Physics", "Political Science", "Psychology", "Sociology", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Biochemistry",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Linguistics",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "abu",
@@ -24,7 +67,35 @@
     "acronym": "ABU",
     "type": "federal",
     "state": "Kaduna",
-    "departments": ["Accounting", "Agricultural Science", "Architecture", "Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Fine Arts", "Geography", "Geology", "History", "Law", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Pharmacy", "Physics", "Political Science", "Sociology", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Fine Arts",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "unn",
@@ -33,7 +104,41 @@
     "acronym": "UNN",
     "type": "federal",
     "state": "Enugu",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Fine Arts", "Geography", "Geology", "History", "Law", "Library Science", "Linguistics", "Mass Communication", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Pharmacy", "Philosophy", "Physics", "Political Science", "Psychology", "Public Administration", "Sociology", "Statistics", "Theatre Arts"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Fine Arts",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Library Science",
+      "Linguistics",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Public Administration",
+      "Sociology",
+      "Statistics",
+      "Theatre Arts"
+    ]
   },
   {
     "id": "oau",
@@ -42,7 +147,33 @@
     "acronym": "OAU",
     "type": "federal",
     "state": "Osun",
-    "departments": ["Agricultural Science", "Architecture", "Biochemistry", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Geography", "Geology", "History", "Law", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Philosophy", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "uniben",
@@ -51,7 +182,34 @@
     "acronym": "UNIBEN",
     "type": "federal",
     "state": "Edo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Environmental Science", "Geography", "Geology", "Law", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Physics", "Political Science", "Public Administration", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Environmental Science",
+      "Geography",
+      "Geology",
+      "Law",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "unilorin",
@@ -60,7 +218,37 @@
     "acronym": "UNILORIN",
     "type": "federal",
     "state": "Kwara",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Geography", "Geology", "History", "Law", "Library Science", "Linguistics", "Mass Communication", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Pharmacy", "Physics", "Political Science", "Sociology", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Library Science",
+      "Linguistics",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "futminna",
@@ -69,7 +257,26 @@
     "acronym": "FUTMINNA",
     "type": "federal",
     "state": "Niger",
-    "departments": ["Agricultural Science", "Architecture", "Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Environmental Science", "Geography", "Geology", "Industrial Chemistry", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Environmental Science",
+      "Geography",
+      "Geology",
+      "Industrial Chemistry",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Physics",
+      "Statistics"
+    ]
   },
   {
     "id": "futa",
@@ -78,7 +285,26 @@
     "acronym": "FUTA",
     "type": "federal",
     "state": "Ondo",
-    "departments": ["Agricultural Science", "Architecture", "Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Environmental Science", "Geography", "Geology", "Industrial Chemistry", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Environmental Science",
+      "Geography",
+      "Geology",
+      "Industrial Chemistry",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Physics",
+      "Statistics"
+    ]
   },
   {
     "id": "funaab",
@@ -87,7 +313,22 @@
     "acronym": "FUNAAB",
     "type": "federal",
     "state": "Ogun",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Environmental Science", "Mathematics", "Microbiology", "Nutrition & Dietetics", "Physics", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Environmental Science",
+      "Mathematics",
+      "Microbiology",
+      "Nutrition & Dietetics",
+      "Physics",
+      "Statistics"
+    ]
   },
   {
     "id": "unijos",
@@ -96,7 +337,33 @@
     "acronym": "UNIJOS",
     "type": "federal",
     "state": "Plateau",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Linguistics", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Philosophy", "Physics", "Political Science", "Psychology", "Sociology", "Theatre Arts"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Linguistics",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Sociology",
+      "Theatre Arts"
+    ]
   },
   {
     "id": "unical",
@@ -105,7 +372,33 @@
     "acronym": "UNICAL",
     "type": "federal",
     "state": "Cross River",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Linguistics", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Physics", "Political Science", "Psychology", "Public Administration", "Sociology", "Theatre Arts"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Linguistics",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Public Administration",
+      "Sociology",
+      "Theatre Arts"
+    ]
   },
   {
     "id": "uniuyo",
@@ -114,7 +407,35 @@
     "acronym": "UNIUYO",
     "type": "federal",
     "state": "Akwa Ibom",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Fine Arts", "Geography", "History", "Law", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Pharmacy", "Philosophy", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Fine Arts",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "unimaid",
@@ -123,7 +444,36 @@
     "acronym": "UNIMAID",
     "type": "federal",
     "state": "Borno",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Geography", "Geology", "History", "Law", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Physics", "Political Science", "Public Administration", "Sociology", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Library Science",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "udusok",
@@ -132,7 +482,29 @@
     "acronym": "UDUSOK",
     "type": "federal",
     "state": "Sokoto",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "buk",
@@ -141,7 +513,40 @@
     "acronym": "BUK",
     "type": "federal",
     "state": "Kano",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Geography", "History", "Law", "Library Science", "Linguistics", "Mass Communication", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Pharmacy", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Environmental Design",
+      "Estate Management",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Library Science",
+      "Linguistics",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Quantity Surveying",
+      "Sociology"
+    ]
   },
   {
     "id": "fuoye",
@@ -150,7 +555,42 @@
     "acronym": "FUOYE",
     "type": "federal",
     "state": "Ekiti",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Electrical Engineering", "English", "Geography", "Geology", "Law", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Political Science", "Public Administration"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Banking and Finance",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Engineering",
+      "Computer Science",
+      "Criminology and Security Studies",
+      "Demography and Social Statistics",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Gender and Development Studies",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Library and Information Science",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacology and Toxicology",
+      "Pharmacy",
+      "Physics",
+      "Physiology",
+      "Political Science",
+      "Psychology",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "fulafia",
@@ -159,7 +599,25 @@
     "acronym": "FULafia",
     "type": "federal",
     "state": "Nasarawa",
-    "departments": ["Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology", "Statistics"]
+    "departments": [
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "fukashere",
@@ -168,7 +626,24 @@
     "acronym": "FUKashere",
     "type": "federal",
     "state": "Gombe",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Statistics"
+    ]
   },
   {
     "id": "fudutse",
@@ -177,7 +652,22 @@
     "acronym": "FUDutse",
     "type": "federal",
     "state": "Jigawa",
-    "departments": ["Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "fudutsinma",
@@ -186,7 +676,23 @@
     "acronym": "FUDutsin-Ma",
     "type": "federal",
     "state": "Katsina",
-    "departments": ["Agricultural Science", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Statistics"
+    ]
   },
   {
     "id": "fugusau",
@@ -195,7 +701,22 @@
     "acronym": "FUGusau",
     "type": "federal",
     "state": "Zamfara",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "fuotuoke",
@@ -204,7 +725,25 @@
     "acronym": "FUOtuoke",
     "type": "federal",
     "state": "Bayelsa",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Public Administration", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "fuwukari",
@@ -213,7 +752,23 @@
     "acronym": "FUWukari",
     "type": "federal",
     "state": "Taraba",
-    "departments": ["Agricultural Science", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "fupre",
@@ -222,7 +777,18 @@
     "acronym": "FUPRE",
     "type": "federal",
     "state": "Delta",
-    "departments": ["Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Environmental Science", "Geology", "Industrial Chemistry", "Mechanical Engineering", "Physics"]
+    "departments": [
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Environmental Science",
+      "Geology",
+      "Industrial Chemistry",
+      "Mechanical Engineering",
+      "Physics"
+    ]
   },
   {
     "id": "futoa",
@@ -231,7 +797,24 @@
     "acronym": "FUTO",
     "type": "federal",
     "state": "Imo",
-    "departments": ["Agricultural Science", "Architecture", "Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Environmental Science", "Geology", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Environmental Science",
+      "Geology",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Physics",
+      "Statistics"
+    ]
   },
   {
     "id": "mouau",
@@ -240,7 +823,20 @@
     "acronym": "MOUAU",
     "type": "federal",
     "state": "Abia",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Environmental Science", "Mathematics", "Microbiology", "Physics", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Environmental Science",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Statistics"
+    ]
   },
   {
     "id": "uniabuja",
@@ -249,7 +845,28 @@
     "acronym": "UNIABUJA",
     "type": "federal",
     "state": "FCT",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Medicine & Surgery", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Administration (Deputy Vice-Chancellor)",
+      "Administration (Vice Chancellor)",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "ndu",
@@ -258,7 +875,29 @@
     "acronym": "NDU",
     "type": "state",
     "state": "Bayelsa",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Mathematics", "Microbiology", "Nursing", "Pharmacy", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Mathematics",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Theatre Arts"
+    ]
   },
   {
     "id": "funai",
@@ -267,7 +906,25 @@
     "acronym": "FUNAI",
     "type": "federal",
     "state": "Ebonyi",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "History", "Law", "Mathematics", "Mass Communication", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "fubirnin-kebbi",
@@ -276,7 +933,24 @@
     "acronym": "FUBK",
     "type": "federal",
     "state": "Kebbi",
-    "departments": ["Agricultural Science", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Medicine & Surgery (MBBS)",
+      "Microbiology",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "lasu",
@@ -285,7 +959,29 @@
     "acronym": "LASU",
     "type": "state",
     "state": "Lagos",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mass Communication", "Mathematics", "Microbiology", "Philosophy", "Physics", "Political Science", "Public Administration", "Sociology", "Theatre Arts"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology",
+      "Theatre Arts"
+    ]
   },
   {
     "id": "rsu",
@@ -294,7 +990,26 @@
     "acronym": "RSU",
     "type": "state",
     "state": "Rivers",
-    "departments": ["Accounting", "Architecture", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Electrical Engineering", "English", "Estate Management", "Geography", "Mathematics", "Mechanical Engineering", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Architecture",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Estate Management",
+      "Geography",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Not specified",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "lautech",
@@ -303,7 +1018,25 @@
     "acronym": "LAUTECH",
     "type": "state",
     "state": "Oyo",
-    "departments": ["Agricultural Science", "Biochemistry", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Electrical Engineering", "Environmental Science", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Physics", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Biochemistry",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "Environmental Science",
+      "Faculty of Computing and Informatics (Dean)",
+      "Faculty of Computing and Informatics (Deputy Dean)",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Physics",
+      "Statistics"
+    ]
   },
   {
     "id": "imsu",
@@ -312,7 +1045,32 @@
     "acronym": "IMSU",
     "type": "state",
     "state": "Imo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mass Communication", "Mathematics", "Medicine & Surgery", "Microbiology", "Philosophy", "Physics", "Political Science", "Public Administration", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Faculty of Social Sciences (Dean)",
+      "Geography",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "aasu",
@@ -321,7 +1079,25 @@
     "acronym": "AAUA",
     "type": "state",
     "state": "Ondo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "eksu",
@@ -330,7 +1106,28 @@
     "acronym": "EKSU",
     "type": "state",
     "state": "Ekiti",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "delsu",
@@ -339,7 +1136,32 @@
     "acronym": "DELSU",
     "type": "state",
     "state": "Delta",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Library Science", "Mass Communication", "Mathematics", "Medicine & Surgery", "Microbiology", "Philosophy", "Physics", "Political Science", "Sociology", "Theatre Arts"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical and Electronic Engineering",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Library Science",
+      "Mass Communication",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Theatre Arts"
+    ]
   },
   {
     "id": "kwasu",
@@ -348,7 +1170,28 @@
     "acronym": "KWASU",
     "type": "state",
     "state": "Kwara",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Environmental Science", "Geography", "History", "Law", "Mass Communication", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Environmental Science",
+      "Geography",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "bsum",
@@ -357,7 +1200,39 @@
     "acronym": "BSUM",
     "type": "state",
     "state": "Benue",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mass Communication", "Mathematics", "Microbiology", "Physics", "Political Science", "Psychology", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Advertising",
+      "Biochemistry",
+      "Biology",
+      "Broadcasting",
+      "Business Administration",
+      "Business Management",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Journalism and Media Studies",
+      "Languages & Linguistics",
+      "Law",
+      "Library & Information Science",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Public Administration",
+      "Public Relations",
+      "Religion & Cultural Studies",
+      "Sociology",
+      "Theatre Arts",
+      "Urban and Regional Planning"
+    ]
   },
   {
     "id": "coou",
@@ -366,7 +1241,33 @@
     "acronym": "COOU",
     "type": "state",
     "state": "Anambra",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mass Communication", "Mathematics", "Medicine & Surgery", "Microbiology", "Philosophy", "Physics", "Political Science", "Public Administration", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Not specified",
+      "Paediatrics",
+      "Philosophy",
+      "Physics",
+      "Physiology",
+      "Political Science",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "oou",
@@ -375,7 +1276,27 @@
     "acronym": "OOU",
     "type": "state",
     "state": "Ogun",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Medicine & Surgery", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "abuad",
@@ -384,7 +1305,23 @@
     "acronym": "ACU",
     "type": "private",
     "state": "Oyo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Mathematics",
+      "Microbiology",
+      "Not specified",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "ebsu",
@@ -393,7 +1330,29 @@
     "acronym": "EBSU",
     "type": "state",
     "state": "Ebonyi",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Mathematics", "Medicine & Surgery", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Biotechnology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "uniosun",
@@ -402,7 +1361,30 @@
     "acronym": "UNIOSUN",
     "type": "state",
     "state": "Osun",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Microbiology", "Nursing", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Central Administration",
+      "Chemistry",
+      "College of Health Sciences",
+      "College of Management & Social Sciences",
+      "College of Science Engineering & Technology",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Microbiology",
+      "Nursing",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Vice Chancellor's Office"
+    ]
   },
   {
     "id": "abusu",
@@ -411,7 +1393,28 @@
     "acronym": "ABSU",
     "type": "state",
     "state": "Abia",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Microbiology", "Philosophy", "Physics", "Political Science", "Public Administration", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Library and Information Science",
+      "Mathematics",
+      "Microbiology",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "nau",
@@ -420,7 +1423,35 @@
     "acronym": "NAU",
     "type": "federal",
     "state": "Anambra",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Geography", "History", "Law", "Mass Communication", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Pharmacy", "Philosophy", "Physics", "Political Science", "Public Administration", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Geography",
+      "History",
+      "Information Technology",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "gsust",
@@ -429,7 +1460,23 @@
     "acronym": "GSU",
     "type": "state",
     "state": "Gombe",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "kasu",
@@ -438,7 +1485,27 @@
     "acronym": "KASU",
     "type": "state",
     "state": "Kaduna",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mass Communication", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Nursing",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "umyu",
@@ -447,7 +1514,32 @@
     "acronym": "UMYU",
     "type": "state",
     "state": "Katsina",
-    "departments": ["Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Arabic",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "ISSCeRER",
+      "Islamic Studies",
+      "Library and Information Science",
+      "Mathematics",
+      "Medicine and Surgery",
+      "Microbiology",
+      "Nigerian Languages",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Public and Private Law",
+      "Sociology"
+    ]
   },
   {
     "id": "plasu",
@@ -456,7 +1548,28 @@
     "acronym": "PLASU",
     "type": "state",
     "state": "Plateau",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Building",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Faculty of Arts (Dean)",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "tasued",
@@ -465,7 +1578,22 @@
     "acronym": "TASUED",
     "type": "state",
     "state": "Ogun",
-    "departments": ["Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Health and Safety Promotion",
+      "History",
+      "Library and Information Science",
+      "Mathematics",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "covenant",
@@ -474,7 +1602,32 @@
     "acronym": "CU",
     "type": "private",
     "state": "Ogun",
-    "departments": ["Accounting", "Architecture", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Electrical Engineering", "English", "Estate Management", "Industrial Chemistry", "International Relations", "Law", "Mass Communication", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Political Science", "Psychology", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Estate Management",
+      "Industrial Chemistry",
+      "International Relations",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Sociology"
+    ]
   },
   {
     "id": "babcock",
@@ -483,7 +1636,29 @@
     "acronym": "BU",
     "type": "private",
     "state": "Ogun",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "History", "International Relations", "Law", "Mass Communication", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Physics", "Political Science", "Public Administration", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "History",
+      "International Relations",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Physics",
+      "Political Science",
+      "Public Administration",
+      "Sociology"
+    ]
   },
   {
     "id": "afe-babalola",
@@ -492,7 +1667,34 @@
     "acronym": "ABUAD",
     "type": "private",
     "state": "Ekiti",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Electrical Engineering", "English", "International Relations", "Law", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Engineering",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "International Relations",
+      "Law",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Mechatronics Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Petroleum Engineering",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Sciences",
+      "Social and Management Sciences"
+    ]
   },
   {
     "id": "bowen",
@@ -501,7 +1703,29 @@
     "acronym": "Bowen",
     "type": "private",
     "state": "Osun",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "History", "Law", "Mass Communication", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical/Electronics Engineering",
+      "Electrical/Electronics Engineering (Adjunct)",
+      "English",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "bells",
@@ -510,7 +1734,22 @@
     "acronym": "BELLS",
     "type": "private",
     "state": "Ogun",
-    "departments": ["Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics"]
+    "departments": [
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Food Science and Technology",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Mechatronics Engineering",
+      "Microbiology",
+      "Not specified",
+      "Physics"
+    ]
   },
   {
     "id": "redeemers",
@@ -519,7 +1758,37 @@
     "acronym": "RUN",
     "type": "private",
     "state": "Osun",
-    "departments": ["Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Computer Science", "Economics", "Electrical Engineering", "English", "International Relations", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Centre for Gender, Humanitarian and Development Studies",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Engineering",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Estate Management",
+      "History",
+      "International Relations",
+      "Law",
+      "Library",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Nursing",
+      "Physics",
+      "Physiology",
+      "Physiotherapy",
+      "Political Science",
+      "Sociology",
+      "Theatre Arts and Film Studies"
+    ]
   },
   {
     "id": "pau",
@@ -528,7 +1797,18 @@
     "acronym": "PAU",
     "type": "private",
     "state": "Lagos",
-    "departments": ["Accounting", "Business Administration", "Computer Science", "Economics", "Electrical Engineering", "English", "Mass Communication", "Mathematics", "Mechanical Engineering", "Philosophy"]
+    "departments": [
+      "Accounting",
+      "Business Administration",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Philosophy"
+    ]
   },
   {
     "id": "aun",
@@ -537,7 +1817,22 @@
     "acronym": "AUN",
     "type": "private",
     "state": "Adamawa",
-    "departments": ["Accounting", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "International Relations", "Law", "Mathematics", "Petroleum Chemistry", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Communication & Multimedia Design",
+      "Computer Science",
+      "Economics",
+      "English",
+      "General Education",
+      "International Relations",
+      "Law",
+      "Mathematics",
+      "Petroleum Chemistry",
+      "Political Science"
+    ]
   },
   {
     "id": "leadcity",
@@ -546,7 +1841,25 @@
     "acronym": "LCU",
     "type": "private",
     "state": "Oyo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "International Relations", "Law", "Mass Communication", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "English",
+      "Faculty of Management and Social Sciences",
+      "International Relations",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "igbinedion",
@@ -555,7 +1868,30 @@
     "acronym": "IUO",
     "type": "private",
     "state": "Edo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "Law", "Mass Communication", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Electrical Engineering",
+      "English",
+      "Geography and Regional Planning",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medical Laboratory Science",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "biu",
@@ -564,7 +1900,26 @@
     "acronym": "BIU",
     "type": "private",
     "state": "Edo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Law", "Mass Communication", "Mathematics", "Medicine & Surgery", "Microbiology", "Nursing", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "caleb",
@@ -573,7 +1928,24 @@
     "acronym": "Caleb",
     "type": "private",
     "state": "Lagos",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "International Relations", "Mass Communication", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "English",
+      "International Relations",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "achievers",
@@ -582,7 +1954,30 @@
     "acronym": "AUO",
     "type": "private",
     "state": "Ondo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "Law", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Banking & Finance",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Electrical and Information Engineering",
+      "English",
+      "General Studies Unit",
+      "Geological Sciences",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Mechatronics & Life Engineering",
+      "Medical Laboratory Science",
+      "Microbiology",
+      "Physics",
+      "Physiology",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "landmark",
@@ -591,7 +1986,20 @@
     "acronym": "LMU",
     "type": "private",
     "state": "Kwara",
-    "departments": ["Agricultural Science", "Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics"]
+    "departments": [
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Physics"
+    ]
   },
   {
     "id": "samuel-adegboyega",
@@ -600,7 +2008,22 @@
     "acronym": "SAU",
     "type": "private",
     "state": "Edo",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "Law", "Mass Communication", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "English",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "crescent",
@@ -609,7 +2032,22 @@
     "acronym": "CUAB",
     "type": "private",
     "state": "Ogun",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "English", "Law", "Mass Communication", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "English",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "gouni",
@@ -618,7 +2056,23 @@
     "acronym": "GOUNI",
     "type": "private",
     "state": "Enugu",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "International Relations", "Mathematics", "Microbiology", "Philosophy", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "International Relations",
+      "Mathematics",
+      "Microbiology",
+      "Philosophy",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "uniport",
@@ -627,7 +2081,38 @@
     "acronym": "UNIPORT",
     "type": "federal",
     "state": "Rivers",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Geography", "Geology", "History", "Law", "Linguistics", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Nursing", "Pharmacy", "Philosophy", "Physics", "Political Science", "Psychology", "Sociology", "Theatre Arts"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Linguistics",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Nursing",
+      "Pharmacy",
+      "Philosophy",
+      "Physics",
+      "Political Science",
+      "Psychology",
+      "Sociology",
+      "Theatre Arts"
+    ]
   },
   {
     "id": "ambrose-alli",
@@ -636,7 +2121,28 @@
     "acronym": "AAU",
     "type": "state",
     "state": "Edo",
-    "departments": ["Accounting", "Agricultural Science", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Medicine & Surgery", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Animal Science",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "nsuk",
@@ -645,7 +2151,27 @@
     "acronym": "NSUK",
     "type": "state",
     "state": "Nasarawa",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "Geology", "History", "Law", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology",
+      "Statistics"
+    ]
   },
   {
     "id": "yabatech",
@@ -654,7 +2180,20 @@
     "acronym": "YABATECH",
     "type": "federal",
     "state": "Lagos",
-    "departments": ["Accounting", "Architecture", "Business Administration", "Chemical Engineering", "Civil Engineering", "Computer Science", "Electrical Engineering", "Estate Management", "Mass Communication", "Mathematics", "Mechanical Engineering", "Statistics"]
+    "departments": [
+      "Accounting",
+      "Architecture",
+      "Business Administration",
+      "Chemical Engineering",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Estate Management",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Statistics"
+    ]
   },
   {
     "id": "atbu",
@@ -663,7 +2202,26 @@
     "acronym": "ATBU",
     "type": "federal",
     "state": "Bauchi",
-    "departments": ["Agricultural Science", "Architecture", "Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Environmental Science", "Geology", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Computer and Communications Engineering",
+      "Electrical Engineering",
+      "Environmental Science",
+      "Geology",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Physics",
+      "Science Education",
+      "Statistics"
+    ]
   },
   {
     "id": "tasu",
@@ -672,7 +2230,24 @@
     "acronym": "TASU",
     "type": "state",
     "state": "Taraba",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Law", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Law",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "yobe-su",
@@ -681,7 +2256,24 @@
     "acronym": "YSU",
     "type": "state",
     "state": "Yobe",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   },
   {
     "id": "bosu",
@@ -690,7 +2282,25 @@
     "acronym": "BASUG",
     "type": "state",
     "state": "Bauchi",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Arabic",
+      "Biochemistry",
+      "Biology",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Islamic Studies",
+      "Mathematics",
+      "Microbiology",
+      "Nigerian Languages and Linguistics",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "kust",
@@ -699,7 +2309,22 @@
     "acronym": "KUST",
     "type": "state",
     "state": "Kano",
-    "departments": ["Agricultural Science", "Biochemistry", "Biology", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Electrical Engineering", "Environmental Science", "Mathematics", "Mechanical Engineering", "Microbiology", "Physics", "Statistics"]
+    "departments": [
+      "Agricultural Science",
+      "Biochemistry",
+      "Biology",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Electrical Engineering",
+      "Environmental Science",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Microbiology",
+      "Physics",
+      "Statistics"
+    ]
   },
   {
     "id": "ssu",
@@ -708,7 +2333,23 @@
     "acronym": "SSU",
     "type": "state",
     "state": "Sokoto",
-    "departments": ["Accounting", "Biochemistry", "Biology", "Business Administration", "Chemistry", "Computer Science", "Economics", "Education", "English", "Geography", "History", "Mathematics", "Microbiology", "Physics", "Political Science"]
+    "departments": [
+      "Accounting",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemistry",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "English",
+      "Geography",
+      "History",
+      "Mathematics",
+      "Microbiology",
+      "Physics",
+      "Political Science"
+    ]
   },
   {
     "id": "enugu-state",
@@ -717,6 +2358,35 @@
     "acronym": "ESUT",
     "type": "state",
     "state": "Enugu",
-    "departments": ["Accounting", "Agricultural Science", "Architecture", "Biochemistry", "Biology", "Business Administration", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Economics", "Education", "Electrical Engineering", "English", "Environmental Science", "Geography", "Geology", "History", "Law", "Mass Communication", "Mathematics", "Mechanical Engineering", "Medicine & Surgery", "Microbiology", "Pharmacy", "Physics", "Political Science", "Sociology"]
+    "departments": [
+      "Accounting",
+      "Agricultural Science",
+      "Architecture",
+      "Biochemistry",
+      "Biology",
+      "Business Administration",
+      "Chemical Engineering",
+      "Chemistry",
+      "Civil Engineering",
+      "Computer Science",
+      "Economics",
+      "Education",
+      "Electrical Engineering",
+      "English",
+      "Environmental Science",
+      "Geography",
+      "Geology",
+      "History",
+      "Law",
+      "Mass Communication",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medicine & Surgery",
+      "Microbiology",
+      "Pharmacy",
+      "Physics",
+      "Political Science",
+      "Sociology"
+    ]
   }
 ]

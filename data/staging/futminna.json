@@ -1,0 +1,21 @@
+[
+  {"name": "Dr. Nurat Abdurrahman", "department": "Mathematics", "sourceUrl": "https://staff.futminna.edu.ng/departments/mathematics"},
+  {"name": "Engr. Dr. Hassan Abdulrahman", "department": "Civil Engineering", "sourceUrl": "https://staff.futminna.edu.ng/departments/civil-engineering"},
+  {"name": "Dr. Mahmud Abubakar", "department": "Civil Engineering", "sourceUrl": "https://staff.futminna.edu.ng/departments/civil-engineering"},
+  {"name": "Taiye Adejumo", "department": "Civil Engineering", "sourceUrl": "https://staff.futminna.edu.ng/departments/civil-engineering"},
+  {"name": "Prof. Kasim Isah", "department": "Physics", "sourceUrl": "https://staff.futminna.edu.ng/departments/physics"},
+  {"name": "Mr. Halilu Jume", "department": "Physics", "sourceUrl": "https://staff.futminna.edu.ng/departments/physics"},
+  {"name": "Abubakar Sadiq Yusuf", "department": "Physics", "sourceUrl": "https://staff.futminna.edu.ng/departments/physics"},
+  {"name": "Dr. Tawakaltu Abdulrasheed-Adeleke", "department": "Biochemistry", "sourceUrl": "https://staff.futminna.edu.ng/departments/biochemistry"},
+  {"name": "Prof. Abdulkadir Abubakar", "department": "Biochemistry", "sourceUrl": "https://staff.futminna.edu.ng/departments/biochemistry"},
+  {"name": "Dr. Musa Busari", "department": "Biochemistry", "sourceUrl": "https://staff.futminna.edu.ng/departments/biochemistry"},
+  {"name": "Theresa Gara", "department": "Biochemistry", "sourceUrl": "https://staff.futminna.edu.ng/departments/biochemistry"},
+  {"name": "Mrs. Murjanatu Ahmed", "department": "Statistics", "sourceUrl": "https://staff.futminna.edu.ng/departments/statistics"},
+  {"name": "Kabiru Hassan Aminu", "department": "Statistics", "sourceUrl": "https://staff.futminna.edu.ng/departments/statistics"},
+  {"name": "Mr. Samuel Oguche", "department": "Statistics", "sourceUrl": "https://staff.futminna.edu.ng/departments/statistics"},
+  {"name": "Dr. Eugene Okenna Agbachi", "department": "Electrical Engineering", "sourceUrl": "https://staff.futminna.edu.ng/departments/electrical-and-electronics-engineering"},
+  {"name": "Abubakar Sadiq Ahmad", "department": "Electrical Engineering", "sourceUrl": "https://staff.futminna.edu.ng/departments/electrical-and-electronics-engineering"},
+  {"name": "Dr. J. O. Onuwe", "department": "Architecture", "sourceUrl": "https://staff.futminna.edu.ng/departments/architecture"},
+  {"name": "Anas Abdullahi", "department": "Computer Science", "sourceUrl": "https://staff.futminna.edu.ng/departments/computer-science"},
+  {"name": "Solomon Adepoju", "department": "Computer Science", "sourceUrl": "https://staff.futminna.edu.ng/departments/computer-science"}
+]
