@@ -1,1 +1,22 @@
-[]
+[
+  {"name": "Prof. Moyosore Salihu Ajao", "department": "Faculty of Allied Health Sciences", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Olawale Moshood Aliyu", "department": "School of Postgraduate Studies", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Taibat Moji Yusuf", "department": "Faculty of Agriculture", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Abdus-Sami'i Imam Arikewuyo", "department": "Faculty of Arts", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Gabriel Olaiya Omotoso", "department": "Faculty of Basic Medical Sciences", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Adekunle Ganiyu Salaudeen", "department": "Faculty of Clinical Sciences", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Ibrahim Laro Abubakar", "department": "Faculty of Education", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Engr. Prof. Abdulbaqi Toyin Abdulrahim", "department": "Faculty of Engineering & Technology", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Binta Ajibola Sulyman", "department": "Faculty of Environmental Sciences", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Isiaka Zubair Aliagan", "department": "Faculty of Information and Communication Technology", "sourceUrl": "https://kwasu.edu.ng/faculty-of-information-and-communication-technology/"},
+  {"name": "Prof. Abdulwahab Muhammad Jamiu Elesin", "department": "Faculty of Law", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Dr. Rahman Oladimeji Mustapha", "department": "Faculty of Management & Social Sciences", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Olusola Oladele James", "department": "Faculty of Pure and Applied Sciences", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Sulaiman Sheu Adua", "department": "Dean of Student Affairs", "sourceUrl": "https://kwasu.edu.ng/provosts-and-deans/"},
+  {"name": "Prof. Moshood Mahmood Jimba", "department": "Deputy Vice Chancellor (Administration)", "sourceUrl": "https://kwasu.edu.ng/senate-members/"},
+  {"name": "Prof. Olubukola Christianah Dada", "department": "Deputy Vice Chancellor (Academic)", "sourceUrl": "https://kwasu.edu.ng/senate-members/"},
+  {"name": "Prof. Abdulsalam Abiodun Salman", "department": "University Librarian", "sourceUrl": "https://kwasu.edu.ng/senate-members/"},
+  {"name": "Prof. Shaykh-Luqman Jimoh", "department": "Office of the Vice Chancellor", "sourceUrl": "https://kwasu.edu.ng/senate-members/"},
+  {"name": "Prof. Emmanuel Oladipo Ajani", "department": "Biochemistry (Faculty of Pure and Applied Sciences)", "sourceUrl": "https://kwasu.edu.ng/faculty-of-pure-and-applied-sciences/"},
+  {"name": "Dr. Abdulazeez Kayode Jimoh", "department": "Faculty of Pure and Applied Sciences", "sourceUrl": "https://kwasu.edu.ng/faculty-of-pure-and-applied-sciences/"}
+]

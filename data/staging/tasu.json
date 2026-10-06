@@ -1,1 +1,11 @@
-[]
+[
+  {"name": "Prof. M.O. Kanu", "department": "Department of Physics", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Prof. R.S. Homsou", "department": "Department of Biological Sciences", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Prof. D.L. David", "department": "Department of Biological Sciences", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Prof. Obadiah O. Elkanah", "department": "Department of Biological Sciences", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Prof. Weltime Medjor", "department": "Department of Chemical Science", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Prof. Y.S. Awari", "department": "Department of Mathematics and Statistics", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Dr. S. Shikaa", "department": "Department of Mathematics and Statistics", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Prof. U.J. Okeke", "department": "Department of Mathematics and Statistics", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"},
+  {"name": "Dr. D.O. Aideyan", "department": "Department of Mathematics and Statistics", "sourceUrl": "https://oer.tsuniversity.edu.ng/index.php/mjse/about/editorialTeam"}
+]
