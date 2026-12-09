@@ -8,14 +8,16 @@ export const metadata = {
   title: "Search - RateMyNaijaLecturer",
 };
 
-export default function SearchPage({
+export const dynamic = "force-dynamic";
+
+export default async function SearchPage({
   searchParams,
 }: {
-  searchParams: { q?: string };
+  searchParams: Promise<{ q?: string }>;
 }) {
-  const query = searchParams.q || "";
-  const results = query.length >= 2 ? search(query) : { universities: [], lecturers: [] };
-  const allUnis = getUniversities();
+  const query = ((await searchParams).q || "").trim().slice(0, 100);
+  const results = query.length >= 2 ? await search(query) : { universities: [], lecturers: [] };
+  const allUnis = await getUniversities();
   const uniMap = new Map(allUnis.map((u) => [u.id, u.name]));
 
   const totalResults = results.universities.length + results.lecturers.length;

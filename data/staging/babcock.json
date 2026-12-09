@@ -1,0 +1,21 @@
+[
+  {"name": "Prof. Olajide Samuel Dada", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Prof. Apollos Nwabuisi Nwaobia", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Olajire Aremu Odunlade", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Toyosi Tolulope Olurin", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Chituru Nkechinyere Alu", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Ayooluwa Eunice Ajayi-Owoeye", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Jerry Danjuma Kwarbai", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Ifayemi Moses Olayinka", "department": "Accounting", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Omowunmi Comfort Akande", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Abolade Francis Akintola", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Prof. Samson Yimka Alalade", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Prof. Folorunso Ilesanmi Akande", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Samson Adeyemi Ogundipe", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Prof. Johnson Ashiemamho Egwakhe", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Prof. Oluseyi Odutola Oduyoye", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Olive Ugadiya Egbuta", "department": "Business Administration", "sourceUrl": "https://babcock.edu.ng/faculty"},
+  {"name": "Dr. Emmanuel Orihentare Eregare", "department": "General Education Division Studies", "sourceUrl": "https://legacy.babcock.edu.ng/geds/staff"},
+  {"name": "Ayokanmi Alao", "department": "General Education Division Studies", "sourceUrl": "https://legacy.babcock.edu.ng/geds/staff"},
+  {"name": "Odugbemi Adedamola", "department": "General Education Division Studies", "sourceUrl": "https://legacy.babcock.edu.ng/geds/staff"}
+]

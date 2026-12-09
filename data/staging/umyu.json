@@ -1,0 +1,777 @@
+[
+  {
+    "name": "Abdulhakim Sa'Idu",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abdulkadir Halliru",
+    "department": "Science and Vocational Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abdulkareem Munir",
+    "department": "Science and Vocational Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abdulkarim Hamza El-Ladan",
+    "department": "ISSCeRER",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abdullahi Sani Kaita",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abdullatif Aminu A.",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abubakar Magaji",
+    "department": "Library and Information Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abubakar Mannir Rawayau",
+    "department": "Biochemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abubakar Sani Tambai",
+    "department": "Political Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abubakar Siddiq Salihu",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Abubakar Umar",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ahmad Aliyu",
+    "department": "Public and Private Law",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ahmad Muhammad Abubakar",
+    "department": "Microbiology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ahmad Sabi'U",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Al-Amin Tukur Danbinta",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Aliyu Kasim",
+    "department": "Economics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Aliyu Lawal Albaba",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Aliyu Sani",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Aminu Aminu Muazu",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Aminu Hamisu",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Aminu Usman",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Asiya Hassanu",
+    "department": "Science and Vocational Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Asma'U Ibrahim Safana",
+    "department": "Biology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Badamasi Shehu",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Bello Salmanu Batsari",
+    "department": "Sociology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Bello Yusuf",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Bilkisu Lawal",
+    "department": "Library and Information Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dahiru Muhammad",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Danjuma Muhammad Auwal",
+    "department": "Mathematics and Statistics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr Baha'Uddeen Salisu Dandashire",
+    "department": "Microbiology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Abdullahi Tanimu",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Abubakar Bello",
+    "department": "Biology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Abubakar Lawal",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Abubakar Sani",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Abubakar Yakubu Kazaure",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Ado Abdulrahman",
+    "department": "Nigerian Languages",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Affan Usman",
+    "department": "Medicine and Surgery",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Ahmed Salisu",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Aliyu Mukhtar Katsina",
+    "department": "Political Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Aminu Musa",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Aminu Salisu",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Aminu Usman",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Aminu Yusuf Dikko",
+    "department": "Public Administration",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Ammaru Ummaru",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Auwal Abdulkadir",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Babatunde Taofik Ademola",
+    "department": "Biology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Bello Shamsuddeen",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Dauda Usman",
+    "department": "Mathematics and Statistics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Fatima Abdullahi",
+    "department": "History and Security Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Fatima Muhktar",
+    "department": "Microbiology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Hamisu Ibrahim",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Hamza Ahmed",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Hamza Ibrahim Kankia",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Ibrahim Baffa Musa Anda",
+    "department": "Medicine and Surgery",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Ibrahim Lawal Kane",
+    "department": "Mathematics and Statistics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Ibrahim Yahaya",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Kabir Kamaluddeen",
+    "department": "Microbiology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Khadija Tukur Batagarawa",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Lawal Yusuf Malumfashi",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Mahmoud Suleiman Imam",
+    "department": "Arabic",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Mansur Haruna",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Mohammed Sada Bature",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Mohammed Tukur Tokawa",
+    "department": "Library and Information Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Mudassir A. Abule",
+    "department": "Library and Information Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Mudassir Badamasi",
+    "department": "Biology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Muhammad Kabir Abubakar",
+    "department": "Library and Information Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Muhammad Zaharaddeen Bello",
+    "department": "Nigerian Languages",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Muhktar Gambo Lawal",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Murtala Mohammed Ruma",
+    "department": "Geography",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Musa Sani Kaware",
+    "department": "Medicine and Surgery",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Mustapha Rumah Bala, Fcai",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Nasir Umar Abdullahi",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Nasiru Hassan Wagini",
+    "department": "Biology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Nura Aliyu",
+    "department": "History and Security Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Nura Liman Chiromawa",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Nura Umar",
+    "department": "Mathematics and Statistics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Sagir Ibrahim Sayyadi",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Sani Idris",
+    "department": "Accounting",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Shuaibu Mustapha",
+    "department": "Nigerian Languages",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Usman Sanusi",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Uwaisu Babba Rafin Dadi",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Yahaya Zayyana Ibrahim",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Dr. Zubairu Umar Darma",
+    "department": "Microbiology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Engnr. Mahmud Ibrahim Anda",
+    "department": "ISSCeRER",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Faisal Ibrahim Shawai",
+    "department": "Agricultural Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Fatima Alhassan",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Fatima Atiku",
+    "department": "Science and Vocational Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Fatima Dalhat",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Hadiza Idris",
+    "department": "Nigerian Languages",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Hauwa Yusuf Labo",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Hayatuddeen Muhammed Ruma",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Hussaini Aliyu Jibril",
+    "department": "Economics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ibrahim Bashir",
+    "department": "English and French",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ibrahim Hassan Sulaiman",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ibrahim Iliyasu",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ibrahim Kabir",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ibrahim Muawiyya Idris",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ibrahim Safiyanu Darma",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Ibrahim Sani",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Iliyasu Musa",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Isma'Il Abbas",
+    "department": "Sociology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Isma'Il Gide",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Isma'Ila Muhammad",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Jamaladdeen Kabir",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Karimatu Mansur Bello",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Khadija Salisu Kankara",
+    "department": "Geography",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Lawal Idris Sada",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Lukman Abdullahi",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Mahmud Abubakar Garba",
+    "department": "Arabic",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Maryam Saddiq",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Maryam Usman",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Mu'Azu Zulkifilu",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Muaz Muhammad Lawal",
+    "department": "Economics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Muhammad Lawal Danrimi",
+    "department": "Accounting",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Muhammad Salisu Muhammad",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Muhammad Sulaiman Rahama",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Muhammadu Marwana Yusuf",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Mujahid Hussaini",
+    "department": "Microbiology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Murja Lawal Musa",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Mustapha Mannir Gafai",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Nafi'U Muhammad",
+    "department": "Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Nafisatu Jamoh",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Nazir Tijjani Zango",
+    "department": "Sociology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Naziru Aminu",
+    "department": "Science and Vocational Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Nura Mukhtar",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Nuraddeen Sayyadi Gafai",
+    "department": "Mathematics and Statistics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Prof. Ibrahim, Yusuf El-Ladan",
+    "department": "Geography",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Prof. Muhammad Musa Salihu",
+    "department": "Arabic",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Prof. Musa Ahmed Karkarku",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Prof. Samaila Muazu Batagarawa",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Prof. Shehu Salihu Muhammad",
+    "department": "Political Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Prof. Yahaya Aliyu Sa'Idu",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Rabi'Atu Mahadi",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Sa'Id Yusuf",
+    "department": "Arabic",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Saadiya Bello Bature",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Sadiq Tijjani Inuwa",
+    "department": "History and Security Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Sagir Garba",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Salisu Ahmed Kabiru",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Sani Sulaiman Yusuf",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Sani Suleiman Haruna",
+    "department": "Islamic Studies",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Shafiu Abubakar Kurfi",
+    "department": "Accounting",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Shamsu Muhammed Aliyu",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Shamsudeen Abdulkarim Jibia",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Sirajo Bello",
+    "department": "Public Administration",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Suleiman Bello",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Suleiman Lawal Gambo",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Surajo Aminu",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Tahir Sagir",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Tasiu Abdullahi Yusuf",
+    "department": "Mathematics and Statistics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Usman Lawal Usman",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Usman Sani",
+    "department": "Physics",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Yahaya Yunusa Riko",
+    "department": "Computer Science",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Yusuf Hussaini",
+    "department": "Education",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Zahra Misbahu Na'Iya",
+    "department": "Microbiology",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  },
+  {
+    "name": "Zainab Ahmad Muhammad",
+    "department": "Pure and Industrial Chemistry",
+    "sourceUrl": "https://staff.umyu.edu.ng/"
+  }
+]

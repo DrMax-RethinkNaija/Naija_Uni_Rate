@@ -1,11 +1,13 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import StarRating from "@/components/ui/StarRating";
 import { ABUSE_TAG_LABELS } from "@/lib/constants";
 import { AbuseTag } from "@/lib/types";
 import Link from "next/link";
+import Turnstile from "@/components/ui/Turnstile";
+import { YEAR_OPTIONS } from "@/lib/constants";
 
 interface University {
   id: string;
@@ -35,7 +37,9 @@ export default function ReviewForm({
   const [lecturers, setLecturers] = useState<LecturerOption[]>([]);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
-  const [success, setSuccess] = useState(false);
+  const [success, setSuccess] = useState<null | "published" | "pending">(null);
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const onToken = useCallback((t: string) => setTurnstileToken(t), []);
 
   // Form state
   const [universityId, setUniversityId] = useState(initialUniversityId || "");
@@ -81,21 +85,7 @@ export default function ReviewForm({
     );
   };
 
-  const yearOptions = [
-    "100 Level",
-    "200 Level",
-    "300 Level",
-    "400 Level",
-    "500 Level",
-    "600 Level",
-    "Postgraduate",
-    "Graduated - 2024",
-    "Graduated - 2023",
-    "Graduated - 2022",
-    "Graduated - 2021",
-    "Graduated - 2020",
-    "Graduated - Before 2020",
-  ];
+  const yearOptions = YEAR_OPTIONS;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -129,6 +119,8 @@ export default function ReviewForm({
           reviewText: reviewText.trim(),
           yearInfo,
           abuseTags,
+          agreedToTerms,
+          turnstileToken,
         }),
       });
 
@@ -137,11 +129,14 @@ export default function ReviewForm({
         throw new Error(data.error || "Failed to submit review");
       }
 
-      setSuccess(true);
-      setTimeout(() => {
-        router.push("/");
-        router.refresh();
-      }, 2000);
+      const data = await res.json();
+      setSuccess(data.status === "published" ? "published" : "pending");
+      if (data.status === "published") {
+        setTimeout(() => {
+          router.push(`/lecturer/${lecturerId}`);
+          router.refresh();
+        }, 2000);
+      }
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong");
     } finally {
@@ -157,8 +152,17 @@ export default function ReviewForm({
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
           </svg>
         </div>
-        <h2 className="text-xl font-bold text-white mb-2">Review Submitted!</h2>
-        <p className="text-gray-400">Thank you for helping fellow students. Redirecting...</p>
+        <h2 className="text-xl font-bold text-white mb-2">Review Submitted</h2>
+        {success === "published" ? (
+          <p className="text-gray-400">Thank you for helping fellow students. Redirecting...</p>
+        ) : (
+          <p className="text-gray-400 max-w-md mx-auto">
+            Thank you. Because your review reports abuse or names a lecturer not yet
+            listed, a moderator will check it before it appears. This usually takes a
+            few days. If you are in danger, please also contact your university or the
+            authorities.
+          </p>
+        )}
       </div>
     );
   }
@@ -244,7 +248,7 @@ export default function ReviewForm({
               onClick={() => setIsNewLecturer(true)}
               className="text-naija-green text-xs hover:underline"
             >
-              Lecturer not listed? Add new
+              Lecturer not listed? Suggest them (checked by a moderator first)
             </button>
           </div>
         ) : (
@@ -253,7 +257,8 @@ export default function ReviewForm({
               type="text"
               value={lecturerName}
               onChange={(e) => setLecturerName(e.target.value)}
-              placeholder="e.g. Dr. A.B. Surname"
+              placeholder="e.g. Dr. A.B. Surname (as on the department staff page)"
+              maxLength={120}
               className="w-full bg-dark-800 border border-dark-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:border-naija-green focus:outline-none"
             />
             <button
@@ -280,6 +285,7 @@ export default function ReviewForm({
           value={courseCode}
           onChange={(e) => setCourseCode(e.target.value)}
           placeholder="e.g. CSC 301"
+          maxLength={20}
           className="w-full bg-dark-800 border border-dark-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:border-naija-green focus:outline-none"
         />
       </div>
@@ -319,6 +325,9 @@ export default function ReviewForm({
         <label className="block text-sm font-medium text-gray-300 mb-2">
           Report Issues <span className="text-gray-600">(if applicable)</span>
         </label>
+        <p className="text-xs text-gray-500 mb-2">
+          Reviews that report an issue are read by a moderator before they appear.
+        </p>
         <div className="flex flex-wrap gap-2">
           {(Object.entries(ABUSE_TAG_LABELS) as [AbuseTag, string][]).map(
             ([tag, label]) => (
@@ -348,11 +357,12 @@ export default function ReviewForm({
           value={reviewText}
           onChange={(e) => setReviewText(e.target.value)}
           rows={5}
-          placeholder="Share your experience with this lecturer. Be honest and specific, but avoid false accusations. Minimum 20 characters."
+          placeholder="Share your own experience with this lecturer. Stick to what you saw or experienced yourself. Do not include your name, matric number, or anything that could identify you or other students. Minimum 20 characters."
+          maxLength={5000}
           className="w-full bg-dark-800 border border-dark-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder-gray-500 focus:border-naija-green focus:outline-none resize-y"
         />
         <p className="text-xs text-gray-500 mt-1">
-          {reviewText.length}/20 minimum characters
+          {reviewText.length}/5000 (minimum 20)
         </p>
       </div>
 
@@ -394,6 +404,8 @@ export default function ReviewForm({
           .
         </label>
       </div>
+
+      <Turnstile onToken={onToken} />
 
       <button
         type="submit"

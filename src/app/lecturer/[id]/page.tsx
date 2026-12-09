@@ -1,21 +1,20 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getLecturerById, getReviews, getUniversityById } from "@/lib/data";
+import { getLecturerById, getPublishedReviews, getUniversityById } from "@/lib/data";
 import { ratingColor, safetyLabel } from "@/lib/utils";
 import ReviewCard from "@/components/ui/ReviewCard";
 import AbuseTag from "@/components/ui/AbuseTag";
 import { AbuseTag as AbuseTagType } from "@/lib/types";
 
-export default function LecturerPage({
-  params,
-}: {
-  params: { id: string };
-}) {
-  const lecturer = getLecturerById(params.id);
+export const dynamic = "force-dynamic";
+
+export default async function LecturerPage(props: { params: Promise<{ id: string }> }) {
+  const { id } = await props.params;
+  const lecturer = await getLecturerById(id);
   if (!lecturer) notFound();
 
-  const university = getUniversityById(lecturer.universityId);
-  const reviews = getReviews({ lecturerId: lecturer.id });
+  const university = await getUniversityById(lecturer.universityId);
+  const reviews = await getPublishedReviews(lecturer.id);
 
   const tagEntries = Object.entries(lecturer.abuseTags)
     .filter(([, count]) => count > 0)
@@ -96,7 +95,10 @@ export default function LecturerPage({
         {/* Abuse tags summary */}
         {tagEntries.length > 0 && (
           <div className="mt-6 pt-4 border-t border-dark-700">
-            <p className="text-xs text-gray-500 mb-2">Reported Issues</p>
+            <p className="text-xs text-gray-500 mb-2">
+              Issues reported by students (allegations, not findings; each was
+              checked by a moderator before publication)
+            </p>
             <div className="flex flex-wrap gap-2">
               {tagEntries.map(([tag, count]) => (
                 <AbuseTag key={tag} tag={tag as AbuseTagType} count={count} />
