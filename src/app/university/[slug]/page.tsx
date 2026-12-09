@@ -3,23 +3,18 @@ import Link from "next/link";
 import { getUniversityBySlug, getLecturers } from "@/lib/data";
 import LecturerCard from "@/components/ui/LecturerCard";
 
-export default function UniversityPage({
-  params,
-  searchParams,
-}: {
-  params: { slug: string };
-  searchParams: { dept?: string };
+export const dynamic = "force-dynamic";
+
+export default async function UniversityPage(props: {
+  params: Promise<{ slug: string }>;
+  searchParams: Promise<{ dept?: string }>;
 }) {
-  const university = getUniversityBySlug(params.slug);
+  const [params, searchParams] = await Promise.all([props.params, props.searchParams]);
+  const university = await getUniversityBySlug(params.slug);
   if (!university) notFound();
 
   const dept = searchParams.dept;
-  let lecturers = getLecturers({ universityId: university.id });
-  if (dept) {
-    lecturers = lecturers.filter(
-      (l) => l.department.toLowerCase() === dept.toLowerCase()
-    );
-  }
+  const lecturers = await getLecturers({ universityId: university.id, department: dept });
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
@@ -76,7 +71,7 @@ export default function UniversityPage({
       {/* Lecturers */}
       <div className="mb-4">
         <p className="text-sm text-gray-500">
-          {lecturers.length} lecturer{lecturers.length !== 1 ? "s" : ""} rated
+          {lecturers.length} lecturer{lecturers.length !== 1 ? "s" : ""} listed
           {dept && ` in ${dept}`}
         </p>
       </div>

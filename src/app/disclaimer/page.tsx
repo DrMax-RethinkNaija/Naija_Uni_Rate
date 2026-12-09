@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+const CONTACT = process.env.NEXT_PUBLIC_CONTACT_EMAIL;
+
 export const metadata = {
   title: "Disclaimer & Terms - RateMyNaijaLecturer",
 };
@@ -27,13 +29,18 @@ export default function DisclaimerPage() {
 
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">
-            2. Anonymity
+            2. Anonymity and Privacy
           </h2>
           <p>
-            All reviews are submitted anonymously. We do not collect, store, or
-            associate any personally identifiable information with reviews. We do
-            not track IP addresses or require user registration. Your identity is
-            protected.
+            No account, name, email or phone number is needed to post a review,
+            and reviews are never linked to their author. To stop spam and vote
+            manipulation, we keep a one-way hash of your connection&apos;s IP
+            address mixed with a secret that changes daily. It cannot be turned
+            back into your IP address, cannot link your activity across days, and
+            is deleted after two days. Raw IP addresses are not stored in our
+            database, although our hosting provider may keep short-term technical
+            logs. Do not put your name, matric number, or details that could
+            identify you or other students in a review.
           </p>
         </section>
 
@@ -65,14 +72,16 @@ export default function DisclaimerPage() {
 
         <section>
           <h2 className="text-lg font-semibold text-white mb-3">
-            5. Review Verification Status
+            5. Moderation
           </h2>
           <p>
-            Reviews are tagged as either &ldquo;Verified&rdquo; or
-            &ldquo;Unverified&rdquo;. &ldquo;Verified&rdquo; indicates that the
-            review has been checked by our moderation team for compliance with
-            these terms. It does not mean the claims in the review have been
-            independently verified as factual.
+            Reviews that report abuse (sexual harassment, extortion,
+            intimidation, grade manipulation or verbal abuse), and reviews of
+            lecturers not yet listed, are read by a moderator before they appear.
+            These are marked &ldquo;Moderator checked&rdquo;. Other reviews appear
+            immediately and are marked &ldquo;Not moderated&rdquo;. A moderator
+            check means the review was judged to meet these terms. It does not
+            mean the claims in it have been investigated or proven.
           </p>
         </section>
 
@@ -94,11 +103,19 @@ export default function DisclaimerPage() {
             7. Content Removal
           </h2>
           <p>
-            We reserve the right to remove any review that violates these terms,
-            including but not limited to: false accusations, hate speech,
-            personally identifiable information of reviewers, or content that
-            does not relate to a genuine educational experience. If you believe a
-            review is defamatory or false, please contact us for review.
+            We remove reviews that break these terms, including false
+            accusations, hate speech, threats, information that identifies
+            reviewers or other students, and content not based on a genuine
+            educational experience. Anyone can use the &ldquo;Report&rdquo; link
+            on a review. If you are the person named in a review, or represent
+            them, and believe it is false or unlawful, write to{" "}
+            {CONTACT ? (
+              <a href={`mailto:${CONTACT}`} className="text-naija-green hover:underline">{CONTACT}</a>
+            ) : (
+              "the contact address listed on this page"
+            )}{" "}
+            with a link to the review and your reasons. We aim to respond within
+            7 days and may take the review down while we look into it.
           </p>
         </section>
 

@@ -1,18 +1,15 @@
 import Link from "next/link";
-import { getUniversities, getLecturers, getReviews } from "@/lib/data";
+import { getUniversities, getMostReviewedLecturers, getCounts } from "@/lib/data";
 import { NIGERIAN_STATES } from "@/lib/constants";
 import LecturerCard from "@/components/ui/LecturerCard";
 import SearchBar from "@/components/ui/SearchBar";
 
-export default function Home() {
-  const universities = getUniversities();
-  const lecturers = getLecturers();
-  const reviews = getReviews();
+export const dynamic = "force-dynamic";
 
-  // Top lecturers by review count
-  const trending = [...lecturers]
-    .sort((a, b) => b.reviewCount - a.reviewCount)
-    .slice(0, 6);
+export default async function Home() {
+  const universities = await getUniversities();
+  const counts = await getCounts();
+  const trending = await getMostReviewedLecturers(6);
 
   // Get university names for lecturer cards
   const uniMap = new Map(universities.map((u) => [u.id, u.name]));
@@ -65,13 +62,13 @@ export default function Home() {
             </div>
             <div>
               <p className="text-2xl sm:text-3xl font-bold text-naija-green">
-                {lecturers.length}
+                {counts.lecturers}
               </p>
-              <p className="text-xs sm:text-sm text-gray-500">Lecturers Rated</p>
+              <p className="text-xs sm:text-sm text-gray-500">Lecturers Listed</p>
             </div>
             <div>
               <p className="text-2xl sm:text-3xl font-bold text-naija-green">
-                {reviews.length}
+                {counts.reviews}
               </p>
               <p className="text-xs sm:text-sm text-gray-500">Reviews</p>
             </div>

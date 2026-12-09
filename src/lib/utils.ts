@@ -1,5 +1,6 @@
 export function generateId(): string {
-  return Date.now().toString(36) + Math.random().toString(36).slice(2, 9);
+  // Unguessable IDs (crypto), so review/suggestion IDs can't be enumerated.
+  return globalThis.crypto.randomUUID().replace(/-/g, "").slice(0, 20);
 }
 
 export function slugify(text: string): string {
@@ -13,16 +14,6 @@ export function computeAverage(ratings: number[]): number {
   if (ratings.length === 0) return 0;
   const sum = ratings.reduce((a, b) => a + b, 0);
   return Math.round((sum / ratings.length) * 10) / 10;
-}
-
-export function getFingerprint(): string {
-  if (typeof window === "undefined") return "";
-  let fp = localStorage.getItem("rmnl_fingerprint");
-  if (!fp) {
-    fp = generateId() + generateId();
-    localStorage.setItem("rmnl_fingerprint", fp);
-  }
-  return fp;
 }
 
 export function timeAgo(dateString: string): string {
